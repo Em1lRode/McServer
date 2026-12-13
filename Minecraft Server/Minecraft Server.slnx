@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Minecraft Server.AppHost/Minecraft Server.AppHost.csproj" />
+  <Project Path="Minecraft Server.ServiceDefaults/Minecraft Server.ServiceDefaults.csproj" />
+  <Project Path="Minecraft Server/Minecraft Server.csproj" />
+</Solution>
